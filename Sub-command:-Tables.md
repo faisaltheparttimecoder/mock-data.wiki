@@ -55,12 +55,13 @@ Global Flags:
   -- OR -- 
   mock t -c -s mocker
   ```
-+ To create 20 fake tables
++ To create 100 fake tables
   ```
-  mock tables --create-tables --num-tables 20 
+  mock tables --create-tables --num-tables 100 
   -- OR -- 
-  mock t -c -n 20
+  mock t -c -n 100
   ```
+  ![100 fake tables](https://github.com/pivotal-legacy/mock-data/blob/image/images/creating-100-tables.gif)
 + To create 20 fake tables with a mix of upper case and lower case table names
   ```
   mock tables --create-tables --num-tables 20 --case-sensitive-table-name 
@@ -92,6 +93,7 @@ Global Flags:
   -- OR -- 
   mock t -t actor
   ```
+  ![faking-into-single-table](https://github.com/pivotal-legacy/mock-data/blob/image/images/faking-data-to-single-table.gif)
 + To fake data on multiple table say "actor" & films
   ```
   mock tables --mock-tables actor,films
@@ -110,6 +112,7 @@ Global Flags:
   -- OR -- 
   mock t -t test1,test2 -s mocker
   ```
+  ![faking-table-by-schema](https://github.com/pivotal-legacy/mock-data/blob/image/images/faking-tables-via-schema.gif)
 + To fake data on that tables with different schema, say "test1" & "test2" belongs to schema "mocker" and "actor" belongs to "public" schema
   ```
   mock tables --mock-tables mocker.test1,mocker.test2,public.actor
@@ -122,6 +125,7 @@ Global Flags:
   -- OR -- 
   mock t -t test1,test2,public.actor -s mocker
   ```
+  ![faking-via-multiple-schema](https://github.com/pivotal-legacy/mock-data/blob/image/images/faking-tables-from-multiple-schema.gif)
 
 + To fake the amount of rows on the table 
   ```
