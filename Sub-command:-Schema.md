@@ -42,7 +42,8 @@ Global Flags:
   -- OR --
   mock s -n <schema-name>
   ```
-
+  ![schema-mocker](https://github.com/pivotal-legacy/mock-data/blob/image/images/schema-mocker.gif)
+**NOTE:** You can only mock on schema at a time, multiple schema is not supported ATM.
 + To fake on all the tables of a schema and insert let say 100 rows
   ```
   mock schema --schema-name <schema-name> --rows 100
