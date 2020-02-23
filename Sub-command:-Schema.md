@@ -2,7 +2,8 @@
 
 The schema sub command is used to mock the data at schema level.
 
-**Short Hand:** The short hand of the schema subcommand is `s`
+**Short Hand:** 
+The short hand of the schema subcommand is `s`
 
 ## Usage
 
