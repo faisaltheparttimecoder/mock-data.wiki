@@ -42,7 +42,7 @@ Global Flags:
 ```
 
 ## Example
-
+### Table Creation
 + To create fake tables
   ```
   mock tables --create-tables
@@ -84,4 +84,48 @@ Global Flags:
   mock tables --create-tables --num-tables 20 --max-table-columns 100 --column-name-prefix random_column
   -- OR -- 
   mock t -c -n 20 -m 100 -y random_column
+  ```
+### Table Mocking
++ To fake data on the table say "actor"
+  ```
+  mock tables --mock-tables actor
+  -- OR -- 
+  mock t -t actor
+  ```
++ To fake data on multiple table say "actor" & films
+  ```
+  mock tables --mock-tables actor,films
+  -- OR -- 
+  mock t -t actor,films
+  ```
++ To fake data on the tables that belongs to a schema say "mocker"
+  ```
+  mock tables --mock-tables mocker.test1,mocker.test2
+  -- OR -- 
+  mock t -t mocker.test1,mocker.test2
+  ```
+  or you can use
+  ```
+  mock tables --mock-tables test1,test2 --schema-name mocker
+  -- OR -- 
+  mock t -t actor,films -s mocker
+  ```
++ To fake data on that tables with different schema, say "test1" & "test2" belongs to schema "mocker" and "actor" belongs to "public" schema
+  ```
+  mock tables --mock-tables mocker.test1,mocker.test2,public.actor
+  -- OR -- 
+  mock t -t mocker.test1,mocker.test2,public.actor
+  ```
+  or you can use
+  ```
+  mock tables --mock-tables test1,test2,public.actor --schema-name mocker
+  -- OR -- 
+  mock t -t actor,films,public.actor -s mocker
+  ```
+
++ To fake the amount of rows on the table 
+  ```
+  mock tables --mock-tables actor --rows 100
+  -- OR -- 
+  mock t -t actor -r 100
   ```
