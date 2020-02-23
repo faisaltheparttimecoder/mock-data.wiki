@@ -108,7 +108,7 @@ Global Flags:
   ```
   mock tables --mock-tables test1,test2 --schema-name mocker
   -- OR -- 
-  mock t -t actor,films -s mocker
+  mock t -t test1,test2 -s mocker
   ```
 + To fake data on that tables with different schema, say "test1" & "test2" belongs to schema "mocker" and "actor" belongs to "public" schema
   ```
@@ -120,7 +120,7 @@ Global Flags:
   ```
   mock tables --mock-tables test1,test2,public.actor --schema-name mocker
   -- OR -- 
-  mock t -t actor,films,public.actor -s mocker
+  mock t -t test1,test2,public.actor -s mocker
   ```
 
 + To fake the amount of rows on the table 
