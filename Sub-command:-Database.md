@@ -50,6 +50,7 @@ Global Flags:
  	-OR-
  	mock d -c -f
   ```
+  ![demo-db-load-data](https://github.com/pivotal-legacy/mock-data/blob/image/images/create-demo-table-load-data.gif)
 
 + To fake data on all the table in the DB 
   ```
