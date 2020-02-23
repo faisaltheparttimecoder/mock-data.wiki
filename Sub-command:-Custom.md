@@ -37,3 +37,46 @@ Global Flags:
 
 ## Example
 
++ Lets take a example of table that has a check constraint ( for eg.s [partition](https://gpdb.docs.pivotal.io/500/admin_guide/ddl/ddl-partition.html#topic67) in greenplum database ) 
++ Now lets build a plan of this table
+  ```
+  mock custom --table-name sales
+  -- OR --
+  mock c -t sales
+  ```
+  ### NOTE: 
+    * If the table is not on the default public schema then use `mock c -t <schema-name>.<table-name>`
+    * If you want to generate plan for multiple table then use  `mock c -t <schema-name1>.<table-name1>,<schema-name2>.<table-name2>...<schema-nameN>.<table-nameN>`
++ Once the plan is generated you will received the location and yaml file at the end `The YAML is saved to file: <PATH>/<FILENAME>`
++ Edit the file generated
+  * On the column you want to take control, set the key `Random: false` from `Random: true`
+  * Now add array of value you would like to mock data to randomly pick under the `Values` key, for eg
+    ```
+ 	   Custom:
+	   - Schema: public
+	     Table: sales
+	     Column:
+	     - Name: id
+	       Type: integer
+	       Random: true
+	       Values: []
+	     - Name: date
+	       Type: date
+	       Random: false
+	       Values:
+	        - 2016-01-01
+	        - 2016-03-01
+	        - 2016-04-01
+	     - Name: amt
+	       Type: numeric(10,2)
+	       Random: true
+	       Values: []
+    ```
+  * Continue this procedure for the rest of the columns you are interested
++ Using the custom generated plan, feed the yaml to the mock tool
+  ```
+  mock custom --file <filename or path/filename> 
+  -- OR --
+  mock c -f <filename or path/filename>
+  ```
+
