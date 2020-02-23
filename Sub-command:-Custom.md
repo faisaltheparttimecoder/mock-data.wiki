@@ -48,6 +48,7 @@ Global Flags:
     * If the table is not on the default public schema then use `mock c -t <schema-name>.<table-name>`
     * If you want to generate plan for multiple table then use  `mock c -t <schema-name1>.<table-name1>,<schema-name2>.<table-name2>...<schema-nameN>.<table-nameN>`
 + Once the plan is generated you will received the location and yaml file at the end `The YAML is saved to file: <PATH>/<FILENAME>`
+![creating-custom-files](https://github.com/pivotal-legacy/mock-data/blob/image/images/custom-file-generation.gif)
 + Edit the file generated
   * On the column you want to take control, set the key `Random: false` from `Random: true`
   * Now add array of value you would like to mock data to randomly pick under the `Values` key, for eg
@@ -79,4 +80,4 @@ Global Flags:
   -- OR --
   mock c -f <filename or path/filename>
   ```
-
+![loading-data-via-custom-file](https://github.com/pivotal-legacy/mock-data/blob/image/images/loading-data-via-custom-file.gif)
