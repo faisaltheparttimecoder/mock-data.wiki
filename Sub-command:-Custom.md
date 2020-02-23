@@ -81,3 +81,9 @@ Global Flags:
   mock c -f <filename or path/filename>
   ```
   ![loading-data-via-custom-file](https://github.com/pivotal-legacy/mock-data/blob/image/images/loading-data-via-custom-file.gif)
++ If you want more rows use the row flag
+  ```
+  mock custom --file <filename or path/filename> --row <total rows number>
+  -- OR --
+  mock c -f <filename or path/filename> -r <total rows number>
+  ```
