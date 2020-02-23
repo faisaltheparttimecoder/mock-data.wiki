@@ -80,4 +80,4 @@ Global Flags:
   -- OR --
   mock c -f <filename or path/filename>
   ```
-![loading-data-via-custom-file](https://github.com/pivotal-legacy/mock-data/blob/image/images/loading-data-via-custom-file.gif)
+  ![loading-data-via-custom-file](https://github.com/pivotal-legacy/mock-data/blob/image/images/loading-data-via-custom-file.gif)
