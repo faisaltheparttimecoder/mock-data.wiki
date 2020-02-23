@@ -43,7 +43,7 @@ Global Flags:
  	-OR-
  	mock d -c
   ```
-
+  ![demo-database](https://github.com/pivotal-legacy/mock-data/blob/image/images/create-demo-database.gif)
 + To create a demo database and fake data on all the table created by the `--create-db` flag and also table that exists on the DB 
   ```
  	mock database --create-db --full-database 
@@ -57,6 +57,7 @@ Global Flags:
  	-OR-
  	mock d -f
   ```
+  ![full-database-mock](https://github.com/pivotal-legacy/mock-data/blob/image/images/mock-full-database.gif)
 
 + To fake data on all the table in the DB with 100 rows
   ```
@@ -64,3 +65,4 @@ Global Flags:
  	-OR-
  	mock d -f -r 100
   ```
+  ![100-rows-full-database](https://github.com/pivotal-legacy/mock-data/blob/image/images/load-full-database-with-100-rows.gif)
