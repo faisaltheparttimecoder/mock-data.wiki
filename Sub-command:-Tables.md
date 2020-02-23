@@ -43,3 +43,45 @@ Global Flags:
 
 ## Example
 
++ To create fake tables
+  ```
+  mock tables --create-tables
+  -- OR -- 
+  mock t -c
+  ```
++ To create fake tables in the schema let say "mocker"
+  ```
+  mock tables --create-tables --schema-name mocker
+  -- OR -- 
+  mock t -c -s mocker
+  ```
++ To create 20 fake tables
+  ```
+  mock tables --create-tables --num-tables 20 
+  -- OR -- 
+  mock t -c -n 20
+  ```
++ To create 20 fake tables with a mix of upper case and lower case table names
+  ```
+  mock tables --create-tables --num-tables 20 --case-sensitive-table-name 
+  -- OR -- 
+  mock t -c -n 20 -j
+  ```
++ To create 20 fake tables with table name starting with "mocked_by_me"
+  ```
+  mock tables --create-tables --num-tables 20 --table-name-prefix mocked_by_me
+  -- OR -- 
+  mock t -c -n 20 -x mocked_by_me
+  ```
++ To create 20 fake tables with number of column b/w 1 to 100
+  ```
+  mock tables --create-tables --num-tables 20 --max-table-columns 100
+  -- OR -- 
+  mock t -c -n 20 -m 100
+  ```
++ To create 20 fake tables with number of column b/w 1 to 100 and column name prefixed with "random_column"
+  ```
+  mock tables --create-tables --num-tables 20 --max-table-columns 100 --column-name-prefix random_column
+  -- OR -- 
+  mock t -c -n 20 -m 100 -y random_column
+  ```
