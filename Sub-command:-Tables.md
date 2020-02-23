@@ -125,7 +125,7 @@ Global Flags:
   -- OR -- 
   mock t -t test1,test2,public.actor -s mocker
   ```
-  ![faking-via-multiple-schema](https://github.com/pivotal-legacy/mock-data/blob/image/images/faking-tables-from-multiple-schema.gif)
+  ![faking-multiple-schema-tables](https://github.com/pivotal-legacy/mock-data/blob/image/images/faking-tables-from-multiple-schema.gif)
 
 + To fake the amount of rows on the table 
   ```
