@@ -1,0 +1,59 @@
+## Introduction
+
+The database sub command is used to mock the data at database level, it also have option to create a demo database.
+
+**Short Hand:** The short hand of the database subcommand is `d`
+
+## Usage
+
+The usage of database subcommand is
+
+```
+[gpadmin@gpdb-m ~]$ mock database --help
+Creates a fake tables mimicking a real life database & also can mock the whole database
+
+Usage:
+  mock database [flags]
+
+Aliases:
+  database, d
+
+Flags:
+  -c, --create-db       Create fake tables mimicking a real life database
+  -f, --full-database   Fake all the tables in the database with fake data
+  -h, --help            help for database
+
+Global Flags:
+  -a, --address string    Hostname where the postgres database lives
+  -d, --database string   Database to mock the data (default "gpadmin")
+  -q, --dont-prompt       Run without asking for confirmation
+  -i, --ignore            Ignore checking and fixing constraints
+  -w, --password string   Password for the user to connect to database
+  -p, --port int          Port number of the postgres database (default 3000)
+  -r, --rows int          Total rows to be faked or mocked (default 10)
+  -u, --username string   Username to connect to the database
+  -v, --verbose           Enable verbose or debug logging
+```
+
+## Example
+
++ To create a demo database 
+  ```
+ 	mock database --create-db  
+ 	-OR-
+ 	mock d -c
+  ```
+
++ To create a demo database and fake data on all the table created by the `--create-db` flag and also table that exists on the DB 
+  ```
+ 	mock database --create-db --full-database 
+ 	-OR-
+ 	mock d -c -f
+  ```
+
++ To fake data on all the table in the DB 
+  ```
+ 	mock database --full-database 
+ 	-OR-
+ 	mock d -f
+  ```
