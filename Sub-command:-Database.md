@@ -57,3 +57,10 @@ Global Flags:
  	-OR-
  	mock d -f
   ```
+
++ To fake data on all the table in the DB with 100 rows
+  ```
+ 	mock database --full-database --rows 100
+ 	-OR-
+ 	mock d -f -r 100
+  ```
