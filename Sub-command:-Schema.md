@@ -36,4 +36,16 @@ Global Flags:
 ```
 
 ## Example
++ To fake on all the tables of a schema 
+  ```
+  mock schema --schema-name <schema-name>
+  -- OR --
+  mock s -n <schema-name>
+  ```
 
++ To fake on all the tables of a schema and insert let say 100 rows
+  ```
+  mock schema --schema-name <schema-name> --rows 100
+  -- OR --
+  mock s -n <schema-name> -r 100
+  ```
