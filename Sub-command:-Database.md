@@ -45,7 +45,14 @@ Global Flags:
   ```
   ![demo-database](https://github.com/pivotal-legacy/mock-data/blob/image/images/create-demo-database.gif)
 
-  Check out this [repo](https://github.com/prisma/database-schema-examples) for more demo databases.
+  If you are interested, check out this [repo](https://github.com/prisma/database-schema-examples/tree/master/postgres) for more demo databases. You can use a query like below to quickly load a demo postgres database objects
+  ```
+   curl https://raw.githubusercontent.com/prisma/database-schema-examples/master/postgres/<TEMPLATE>/schema.sql | psql -U <USERNAME> -d <DATABASE>
+  ```
+  for eg
+  ```
+  curl https://raw.githubusercontent.com/prisma/database-schema-examples/master/postgres/sakila/schema.sql | psql -U postgres -d testme
+  ```
 + To create a demo database and fake data on all the table created by the `--create-db` flag and also table that exists on the DB 
   ```
  	mock database --create-db --full-database 
