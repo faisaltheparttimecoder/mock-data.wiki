@@ -47,7 +47,7 @@ Global Flags:
 
   If you are interested, check out this [repo](https://github.com/prisma/database-schema-examples/tree/master/postgres) for more demo databases. You can use a query like below to quickly load a demo postgres database objects
   ```
-   curl https://raw.githubusercontent.com/prisma/database-schema-examples/master/postgres/<TEMPLATE>/schema.sql | psql -U <USERNAME> -d <DATABASE>
+   curl https://raw.githubusercontent.com/prisma/database-schema-examples/master/postgres/<TEMPLATE>/schema.sql | psql -d <DATABASE> ....<FLAGS>
   ```
   for eg
   ```
