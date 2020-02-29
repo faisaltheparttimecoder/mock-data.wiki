@@ -44,6 +44,8 @@ Global Flags:
  	mock d -c
   ```
   ![demo-database](https://github.com/pivotal-legacy/mock-data/blob/image/images/create-demo-database.gif)
+
+  Check out this [repo](https://github.com/prisma/database-schema-examples) for more demo databases.
 + To create a demo database and fake data on all the table created by the `--create-db` flag and also table that exists on the DB 
   ```
  	mock database --create-db --full-database 
