@@ -1,12 +1,26 @@
 ## Introduction
-There are three ways to connect to database using this tool
+There are four ways to connect to database using this tool
 
-1.  Using the command line arguments
-2.  Using the environment variables
-3.  Using the default arguments
+1. Using Postgres URI
+1. Using the command line arguments
+1. Using the environment variables
+1. Using the default arguments
 
 **NOTE:**
-When using the above option, the precedence is taken based on the order mentioned above, i.e command line take precedence over environment variable, environment variable over default etc.
+When using the above option, the precedence is taken based on the order mentioned above, i.e uri take precedence our arguments, command line take precedence over environment variable, environment variable over default etc.
+
+## URI
+Use URI flag to connect to postgres database
+ ```
+ --uri string        Postgres connection URI, eg. postgres://user:pass@host:=port/db?sslmode=disable
+ ```
+
+eg.s with uri
+ ```
+ mock <sub command> <flags> --uri postgres://user:pass@host:port/db?sslmode=disable
+ ```
+
+If you have SSLMODE enabled on your database environment, then use URI to control the SSL options. For various options available with `sslmode` check this [line on the file](https://github.com/go-pg/pg/blob/v10/options.go#L223)
 
 ## Command line arguments
 
@@ -18,6 +32,7 @@ The command line argument flags available to connect to database includes
   -w, --password string   Password for the user to connect to database
   -p, --port int          Port number of the postgres database (default 5432)
   -u, --username string   Username to connect to the database
+      --uri string        Postgres connection URI, eg. postgres://user:pass@host:=port/db?sslmode=disable
 ```
 
 usage of command line arguments include
