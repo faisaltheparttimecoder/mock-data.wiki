@@ -32,7 +32,6 @@ The command line argument flags available to connect to database includes
   -w, --password string   Password for the user to connect to database
   -p, --port int          Port number of the postgres database (default 5432)
   -u, --username string   Username to connect to the database
-      --uri string        Postgres connection URI, eg. postgres://user:pass@host:=port/db?sslmode=disable
 ```
 
 usage of command line arguments include
