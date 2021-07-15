@@ -127,7 +127,7 @@ As indicated above, you have choice of three ways to control the data to be load
   -- OR --
   mock c -t employee
   ```
-+ Edit the yaml generated using the above command to include realistic keys like below, for the complete list of keys available key out [here](https://github.com/pivotal-gss/mock-data/blob/master/custom.go#L29) 
++ Edit the yaml generated using the above command to include realistic keys like below, for the complete list of realistic keys available check out this part of the code available [here](https://github.com/pivotal-gss/mock-data/blob/master/custom.go#L29) 
   ```
   Custom:
   - Schema: public
