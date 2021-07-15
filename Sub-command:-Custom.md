@@ -5,7 +5,7 @@ Mock Data tool is designed with mocking tables based on the datatype of a column
 1. User can pick which column to skip and let mock data tool decide the best data for it
 1. User can control what kind of data goes to a column i.e user can feed in custom dataset to mock ( i.e picked randomly during mocking )
 1. User can select from the list of supported realistic data key
-> NOTE: For all the realistic key, [checkout the page](https://github.com/pivotal-gss/mock-data/blob/master/custom.go#L29)
+> NOTE: For all the realistic key, [checkout the page](https://github.com/pivotal-gss/mock-data/blob/master/custom.go#L33)
 
 Under the `custom` subcommand the user is provided with a file and a plan of how the data will be loaded to the columns, the file can then be modified and fed to the tool to control the dataset to mock.
 
@@ -127,7 +127,7 @@ As indicated above, you have choice of three ways to control the data to be load
   -- OR --
   mock c -t employee
   ```
-+ Edit the yaml generated using the above command to include realistic keys like below, for the complete list of realistic keys available check out this part of the code available [here](https://github.com/pivotal-gss/mock-data/blob/master/custom.go#L29) 
++ Edit the yaml generated using the above command to include realistic keys like below, for the complete list of realistic keys available check out this part of the code available [here](https://github.com/pivotal-gss/mock-data/blob/master/custom.go#L33) 
   ```
   Custom:
   - Schema: public
