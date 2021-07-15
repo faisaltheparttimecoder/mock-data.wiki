@@ -53,7 +53,12 @@ Global Flags:
 
 ## Example
 
-### Custom Dataset
+As indicated above, you have choice of three ways to control the data to be loaded onto a table, click below if you want to quickly jump to the one you are interested
+* [User Generated](#user-generated-dataset)
+* [Realistic](#realistic-dataset)
+* [All Combination](#random--user-generated--realistic-dataset)
+
+### User Generated Dataset
 
 + Lets take a example of table that has a check constraint ( for eg.s [partition](https://gpdb.docs.pivotal.io/500/admin_guide/ddl/ddl-partition.html#topic67) in greenplum database or create have your own postgres database tables) 
 + Now lets build a plan of this table
